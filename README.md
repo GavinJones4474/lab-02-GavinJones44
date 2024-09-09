@@ -2,7 +2,7 @@
 Modelling and Model Error
 
 # Lab02 – Modelling and Model Error
-CSC4601 Theory of Machine Learning
+CSC4601/5601 Theory of Machine Learning
 
 ## Learning Outcomes
 - Build confidence and familiarity with model parameters, model input/output, model
@@ -26,7 +26,7 @@ The two models you will use are a gaussian distribution and a multi-dimensional 
 You have been provided with two data sets (gaussdist.csv and advertising.csv). Your job will be to use your jupyter notebook to explore the dataset and implement the models. You will then use these models to make predictions of the dependent variable. You will finish by quantifying the difference, or error, between the model predictions (output) and the dataset that you have.
 
 ## Jupyter Notebook – Running experiments
-Create a Jupyter notebook named lab02 in the code directory. The notebook should have a title, your name, and an introduction that describes what will be covered in the lab.
+Create a Jupyter notebook named lab02 in the code directory. The notebook should have a title and your name.
 
 Each of the following steps should be performed in individual cells in your jupyter notebook.
 
@@ -37,7 +37,7 @@ Each of the following steps should be performed in individual cells in your jupy
 1. Load the gaussdist.csv into your notebook.
 2. Identify the columns associated with the response variable and the feature variable. Hint: Look at the expected output for a gaussian – it is not monotonic. The relationship between independent and dependent values is 1-to-1.
 3. The features and response variables should be stored in separate numpy arrays.
-4. Plot the feature (x-axis) versus the response (y-axis) of the gaussdist.csv dataset. Make sure to label your plot.
+4. Plot the feature (horizontal axis) versus the response (vertical axis) of the gaussdist.csv dataset. Make sure to label your plot.
 
 ### Part II – Model Familiarity
 1. In a new cell, use markdown to write out the mathematical form of the Gaussian Distribution PDF. (Hint: Jupyter markdown cells support MathJax – You can find a LaTeX cheat sheet here) In this same cell, identify the following:
@@ -71,14 +71,15 @@ One common metric used to quantify error is known as Mean Absolute Error. Use th
 ## Experiment 2: Multiple Linear Regression Model
 4 Independent Variables – 1 Dependent Variable – 4 Parameters
 For this experiment, you should repeat each of the 5 parts as you did for experiment 1. To help we have provided some additional information below.
-1. You will use the advertising.csv dataset for the multiple linear regression linear model. The Sales variable will be the response variable that you want to predict (dependent variable). This means that there is a 4-1 relationship between independent and dependent variables.
-2. When plotting the data and model output, you now have 4 independent variables and 1 dependent variable. For this lab we want you to only use 2-dimensional (axis) plots to show the relationships between independent variables and independent variables as well as independent variables and the dependent variable. Therefore, you will need multiple plots to visualize the dataset and model output. No - you may not plot multiple features on the same axis. Yes - we know that is a lot of plots. No - do it anyway.
-3. When identifying the independent variables of the multiple linear regression it may be helpful to label the variables using the variable names from the dataset. While this is not necessary, it may help interpretability and avoid confusion.
-4. You are tasked with picking the model parameters. Pick two sets of model parameters and plot the model predictions. Points will not be deducted for a poor choice of model parameters - unless your choices are not in the spirit of the lab – e.g. all 0’s.
-5. Don’t forget to quantify the error between your model predictions and the given data (Sales).
+  - You will use the advertising.csv dataset for the multiple linear regression linear model. The Sales variable will be the response variable that you want to predict (dependent variable). This means that there is a 4-1 relationship between independent and dependent variables.
+  - When plotting the data and model output, you now have 4 independent variables and 1 dependent variable. For this lab we want you to only use 2-dimensional (axis) plots to show the relationships between independent variables and independent variables as well as independent variables and the dependent variable. Therefore, you will need multiple plots to visualize the dataset and model output. No - you may not plot multiple features on the same axis. Yes - we know that is a lot of plots. No - do it anyway.
+  - When identifying the independent variables of the multiple linear regression it may be helpful to label the variables using the variable names from the dataset. While this is not necessary, it may help interpretability and avoid confusion.
+  - You are tasked with picking the model parameters. Pick two sets of model parameters and plot the model predictions. Points will not be deducted for a poor choice of model parameters - unless your choices are not in the spirit of the lab – e.g. all 0’s.
+  - Don’t forget to quantify the error between your model predictions and the given data (Sales).
 
 ## Questions:
-After you run all the experiments create a markdown cell at the beginning of your notebook to answer the following questions (it should appear after the introduction). Copy and paste each question into the cell prior to answering it. The following questions will be graded:
+Write up the answers to the questions in a short word document; aim for around 2 pages of text and include all graphics generated.  Add footnotes identifying which sentence addresses which questions.  Write in complete sentences organized into paragraphs -- your goal is to explain what you've done and what you've learned to your audience (me!). If you include figures (which you should do - check the rubric), you should number the figures and reference them directly in the text (no orphan figures!!). Accordingly, you may seek to emulate some of the sections of a research paper - introduction, methods, results, and discussion. The answers to the questions should be in the discussion.  Include the appropriate plots you've generated as mentioned above.  Convert this to pdf and submit it.  Submit your .ipynb file as well.
+
 1. Describe the relationship between the number of independent variables, dependent variables, and model parameters. If there is no dependence between them, please state this and discuss why this might be or what implications it has.
 2. For this lab you were given datasets that had paired independent and dependent variables (supervised data).
   - What would your model do if you gave it an independent variable value not from this dataset?
@@ -95,9 +96,8 @@ After you run all the experiments create a markdown cell at the beginning of you
 5. How well did the model parameter sets you chose for experiment 2 perform? With the methods and tools that you have at your disposal, can you think of a more structured way to find a good set of parameters rather than picking a set and checking? Hint: It is relatively inexpensive to evaluate these models. How could you use a loop, or set of loops, to find a set of model parameters that have low error?
 
 ## Submission Instructions and Grading Criteria
-All written code (the lab notebook) should be placed in the code folder and pushed. Upload the PDF of the notebook through Canvas (as backup if needed - not required).
+All written code (the lab notebook) should be placed in the code folder and pushed. Notebooks should be cleared, restarted, and run at completion such that all output are shown. Upload the PDF of the report through Canvas.
 I will be looking for the following:
-- A title, your name, an introduction (including your own summary of the lab), and your answers to the reflection questions at the top of the notebook in Markdown.
 - Proper effort was put into each part of each experiment
 - That you have the appropriate number of plots and they look reasonable. I will be checking for proper axis labels.
 - Obvious effort went into answering the reflection questions.
